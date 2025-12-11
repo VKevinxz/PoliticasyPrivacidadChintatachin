@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Cofradías App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                    <path d="M2 17l10 5 10-5"></path>
+                    <path d="M2 12l10 5 10-5"></path>
+                </svg>
+                <span>Cofradías App</span>
+            </div>
+        </header>
+
+        <main>
+            <h1>Política de Privacidad</h1>
+            <p class="last-updated">Última actualización: 11 de diciembre de 2025</p>
+
+            <section>
+                <h2>1. Introducción</h2>
+                <p>
+                    Bienvenido a <strong>Cofradías App</strong>. Esta aplicación está diseñada para facilitar la organización 
+                    y seguimiento de procesiones y eventos religiosos de cofradías. Nos comprometemos a proteger su privacidad 
+                    y a ser transparentes sobre cómo recopilamos, usamos y protegemos su información personal.
+                </p>
+                <p>
+                    Esta Política de Privacidad explica qué información recopilamos, cómo la utilizamos, con quién la 
+                    compartimos y los derechos que usted tiene sobre sus datos.
+                </p>
+            </section>
+
+            <section>
+                <h2>2. Información que Recopilamos</h2>
+                
+                <h3>2.1 Información de Cuenta</h3>
+                <p>Cuando se registra como organizador en nuestra aplicación, recopilamos:</p>
+                <ul>
+                    <li><strong>Correo electrónico:</strong> Para identificar su cuenta y comunicarnos con usted.</li>
+                    <li><strong>Contraseña:</strong> Almacenada de forma segura y encriptada para proteger su cuenta.</li>
+                    <li><strong>Nombre de usuario o perfil:</strong> Si decide proporcionarlo.</li>
+                </ul>
+
+                <h3>2.2 Datos de Ubicación</h3>
+                <p>Nuestra aplicación recopila datos de ubicación GPS para el funcionamiento de las siguientes características:</p>
+                <ul>
+                    <li><strong>Seguimiento de procesiones en tiempo real:</strong> Cuando inicia una sesión de tracking, 
+                        la aplicación registra su ubicación para mostrar el recorrido de la procesión en el mapa.</li>
+                    <li><strong>Ubicación en segundo plano:</strong> Para mantener el seguimiento activo incluso cuando 
+                        la aplicación está en segundo plano, necesitamos acceso continuo a su ubicación durante las sesiones de tracking.</li>
+                    <li><strong>Puntos de interés:</strong> Las ubicaciones de las actividades y paradas de las procesiones.</li>
+                </ul>
+                <div class="highlight">
+                    <strong>⚠️ Importante:</strong> Los datos de ubicación en segundo plano solo se recopilan cuando usted 
+                    inicia activamente una sesión de seguimiento de procesión. Usted tiene control total sobre cuándo 
+                    se activa esta función.
+                </div>
+
+                <h3>2.3 Información de Cofradías y Eventos</h3>
+                <p>Recopilamos información relacionada con la organización de eventos:</p>
+                <ul>
+                    <li>Nombres y descripciones de cofradías</li>
+                    <li>Fechas y horarios de eventos</li>
+                    <li>Direcciones y coordenadas de puntos de encuentro</li>
+                    <li>Imágenes subidas para identificar cofradías</li>
+                </ul>
+
+                <h3>2.4 Datos Técnicos</h3>
+                <p>Automáticamente recopilamos:</p>
+                <ul>
+                    <li>Tipo de dispositivo y sistema operativo</li>
+                    <li>Identificadores únicos del dispositivo</li>
+                    <li>Registros de uso de la aplicación</li>
+                    <li>Información de fallos y errores para mejorar el servicio</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Cómo Utilizamos su Información</h2>
+                <p>Utilizamos la información recopilada para:</p>
+                <ul>
+                    <li><strong>Proporcionar nuestros servicios:</strong> Permitir la organización y seguimiento de procesiones.</li>
+                    <li><strong>Mostrar mapas en tiempo real:</strong> Visualizar el recorrido de las procesiones para organizadores y participantes.</li>
+                    <li><strong>Gestión de cuenta:</strong> Autenticar usuarios y mantener la seguridad de las cuentas.</li>
+                    <li><strong>Comunicaciones:</strong> Enviar notificaciones relacionadas con sus cofradías y eventos.</li>
+                    <li><strong>Mejora del servicio:</strong> Analizar el uso para mejorar la funcionalidad de la aplicación.</li>
+                    <li><strong>Soporte técnico:</strong> Resolver problemas y responder a consultas.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Almacenamiento y Seguridad de Datos</h2>
+                <p>
+                    Utilizamos <strong>Supabase</strong> como nuestra plataforma de backend, que proporciona:
+                </p>
+                <ul>
+                    <li>Encriptación de datos en tránsito (TLS/SSL)</li>
+                    <li>Encriptación de datos en reposo</li>
+                    <li>Almacenamiento seguro de contraseñas con hash</li>
+                    <li>Autenticación segura basada en tokens JWT</li>
+                </ul>
+                <p>
+                    Las credenciales sensibles se almacenan localmente en su dispositivo usando 
+                    <strong>Flutter Secure Storage</strong>, que utiliza el Keychain en iOS y 
+                    EncryptedSharedPreferences en Android.
+                </p>
+            </section>
+
+            <section>
+                <h2>5. Compartición de Datos</h2>
+                <p>
+                    <strong>No vendemos sus datos personales.</strong> Solo compartimos información en las siguientes circunstancias:
+                </p>
+                <ul>
+                    <li><strong>Con otros usuarios:</strong> Los datos de ubicación de procesiones activas pueden ser 
+                        visibles para otros usuarios que sigan la misma cofradía.</li>
+                    <li><strong>Proveedores de servicios:</strong> Utilizamos servicios de terceros (Supabase) para 
+                        almacenamiento y autenticación, sujetos a sus propias políticas de privacidad.</li>
+                    <li><strong>Requisitos legales:</strong> Cuando sea requerido por ley o para proteger derechos legales.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>6. Sus Derechos</h2>
+                <p>Usted tiene derecho a:</p>
+                <ul>
+                    <li><strong>Acceso:</strong> Solicitar una copia de sus datos personales.</li>
+                    <li><strong>Rectificación:</strong> Corregir datos inexactos o incompletos.</li>
+                    <li><strong>Eliminación:</strong> Solicitar la eliminación de sus datos (derecho al olvido).</li>
+                    <li><strong>Portabilidad:</strong> Recibir sus datos en un formato estructurado.</li>
+                    <li><strong>Oposición:</strong> Oponerse al procesamiento de sus datos en ciertas circunstancias.</li>
+                    <li><strong>Retirar consentimiento:</strong> Puede desactivar permisos de ubicación en cualquier momento 
+                        desde la configuración de su dispositivo.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>7. Permisos de la Aplicación</h2>
+                <p>Nuestra aplicación solicita los siguientes permisos:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Permiso</th>
+                            <th>Propósito</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ubicación (siempre)</td>
+                            <td>Seguimiento de procesiones incluso con la app en segundo plano</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación (en uso)</td>
+                            <td>Mostrar su posición en el mapa</td>
+                        </tr>
+                        <tr>
+                            <td>Notificaciones</td>
+                            <td>Alertas sobre procesiones y eventos</td>
+                        </tr>
+                        <tr>
+                            <td>Internet</td>
+                            <td>Sincronización de datos y mapas</td>
+                        </tr>
+                        <tr>
+                            <td>Primer plano de servicio</td>
+                            <td>Mantener el tracking activo en segundo plano</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h2>8. Retención de Datos</h2>
+                <p>
+                    Conservamos sus datos mientras su cuenta esté activa. Los datos de sesiones de tracking 
+                    (ubicaciones de procesiones) se mantienen para fines históricos y estadísticos, pero pueden 
+                    ser eliminados a su solicitud.
+                </p>
+                <p>
+                    Después de eliminar su cuenta, sus datos personales serán eliminados en un plazo de 30 días, 
+                    excepto cuando sea necesario retenerlos por obligaciones legales.
+                </p>
+            </section>
+
+            <section>
+                <h2>9. Menores de Edad</h2>
+                <p>
+                    Nuestra aplicación no está dirigida a menores de 13 años. No recopilamos intencionalmente 
+                    información de niños menores de esta edad. Si descubre que un menor ha proporcionado 
+                    información personal, contáctenos para eliminarla.
+                </p>
+            </section>
+
+            <section>
+                <h2>10. Cambios en esta Política</h2>
+                <p>
+                    Podemos actualizar esta Política de Privacidad periódicamente. Le notificaremos sobre 
+                    cambios significativos a través de la aplicación o por correo electrónico. Le recomendamos 
+                    revisar esta política regularmente.
+                </p>
+            </section>
+
+            <section>
+                <h2>11. Contacto</h2>
+                <p>
+                    Si tiene preguntas, comentarios o solicitudes relacionadas con esta Política de Privacidad 
+                    o el manejo de sus datos personales, puede contactarnos en:
+                </p>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> <a href="mailto:vkevinxz@gmail.com">vkevinxz@gmail.com</a></p>
+                    <p><strong>Asunto:</strong> Política de Privacidad - Cofradías App</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>12. Legislación Aplicable</h2>
+                <p>
+                    Esta Política de Privacidad se rige por el Reglamento General de Protección de Datos (RGPD) 
+                    de la Unión Europea y la legislación española de protección de datos (LOPDGDD), así como 
+                    cualquier otra normativa aplicable en su jurisdicción.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Cofradías App. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="terminos.html">Términos de Servicio</a>
+                <span>|</span>
+                <a href="index.html">Política de Privacidad</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
